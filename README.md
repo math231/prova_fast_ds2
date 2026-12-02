@@ -1,8 +1,8 @@
-# Sistema Final DS2 – API de Categorias e Produtos
+# prova_fast_ds2 – API de Categorias e Produtos
 
 ## Descrição do sistema
 
-API REST feita para a Avaliação Final de DS2 (ETEC Itaquera). Ela cadastra **categorias** e **produtos**, guarda tudo em um banco de dados SQLite (os dados não se perdem ao reiniciar) e valida os dados de entrada.
+API REST feita para a prova_fast_ds2 (ETEC Itaquera). Ela cadastra **categorias** e **produtos**, guarda tudo em um banco de dados SQLite (os dados não se perdem ao reiniciar) e valida os dados de entrada.
 
 ### O Relacionamento 1:N
 
@@ -38,8 +38,8 @@ app/
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/math231/sistema_final_ds2.git
-cd sistema_final_ds2
+git clone https://github.com/math231/prova_fast_ds2.git
+cd prova_fast_ds2
 
 # 2. Criar e ativar o ambiente virtual (Windows)
 python -m venv .venv
@@ -53,7 +53,7 @@ python -m uvicorn app.main:app --reload
 ```
 
 Abra **http://127.0.0.1:8000/docs** para usar o Swagger.
-O arquivo `sistema_final_ds2.db` é criado automaticamente na primeira execução.
+O arquivo `prova_fast_ds2.db` é criado automaticamente na primeira execução.
 
 ## Comandos Git utilizados
 
@@ -62,6 +62,6 @@ git init                              # inicia o repositório Git na pasta do pr
 git add .                             # adiciona todos os arquivos (respeitando o .gitignore)
 git commit -m "Projeto final DS2"     # registra o commit com uma mensagem
 git branch -M main                    # renomeia a branch principal para main
-git remote add origin https://github.com/math231/sistema_final_ds2.git   # liga o repositório local ao do GitHub
+git remote add origin https://github.com/math231/prova_fast_ds2.git   # liga o repositório local ao do GitHub
 git push -u origin main               # envia o projeto para o GitHub
 ```
